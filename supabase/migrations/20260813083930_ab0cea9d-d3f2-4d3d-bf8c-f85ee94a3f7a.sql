@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.approve_wallet_topup(uuid, uuid, text) FROM anon, authenticated;

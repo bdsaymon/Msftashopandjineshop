@@ -1,0 +1,1 @@
+UPDATE public.app_config SET is_public = false WHERE key = 'admin_api_fields';

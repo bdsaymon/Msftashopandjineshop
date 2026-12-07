@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.sync_admin_access_on_user() FROM PUBLIC, anon, authenticated;
