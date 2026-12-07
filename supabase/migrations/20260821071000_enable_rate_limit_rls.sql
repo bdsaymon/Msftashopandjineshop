@@ -1,0 +1,1 @@
+ALTER TABLE public.rate_limit_hits ENABLE ROW LEVEL SECURITY;

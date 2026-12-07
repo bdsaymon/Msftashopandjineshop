@@ -1,0 +1,136 @@
+{
+  "$comment": "MSFTA SHOP v9.3 — JineShop catalog import review file. Only publicly listed names, package labels and prices, checked 2026-12-07. JineShop artwork/branding is NOT included. This file is validated by scripts/validate-catalog.mjs and mirrors supabase/migrations/20261207120000_jineshop_catalog_import.sql. Do not add prices that are not visible on the public source page.",
+  "source": "https://jineshop.com/",
+  "checkedOn": "2026-12-07",
+  "currency": "BDT",
+  "categories": [
+    {
+      "slug": "game-topup",
+      "name": "GAME TOP-UP",
+      "title": "GAME TOP-UP",
+      "subtitle": "Mobile game credits and top-ups",
+      "sort_order": 5,
+      "status": "active"
+    },
+    {
+      "slug": "gift-vouchers",
+      "name": "GIFT VOUCHERS",
+      "title": "GIFT VOUCHERS",
+      "subtitle": "Digital vouchers and redeem codes",
+      "sort_order": 6,
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "slug": "jineshop-unipin-voucher",
+      "name": "UniPin Voucher (BDT)",
+      "categorySlug": "gift-vouchers",
+      "categoryKey": "gift-vouchers",
+      "icon": "🎟️",
+      "image": "/images/products/ff-unipin.webp",
+      "gradient": "from-violet-600 to-indigo-800",
+      "description": "UniPin voucher codes with multiple BDT denominations.",
+      "deliveryTime": "Provider-dependent",
+      "discountPercent": 0,
+      "stock": 999,
+      "status": "active",
+      "verified": true,
+      "sourceUrl": "https://jineshop.com/giftvoucher/71/unipin-voucher",
+      "inputLabel": "Email / WhatsApp Number",
+      "inputPlaceholder": "Enter your contact details for voucher delivery",
+      "rules": [
+        "Voucher top-up is for Bangladesh server only.",
+        "The JineShop page instructs customers to redeem codes at shop.garena.my.",
+        "If the code displays UPBD, use the UniPin Gift Card flow.",
+        "If the code displays BDMB, use the UniPin Voucher flow.",
+        "Check the selected denomination before confirming the order."
+      ],
+      "packages": [
+        { "label": "25 Diamond Code", "price": 23 },
+        { "label": "50 Diamond Code", "price": 36 },
+        { "label": "115 Diamond Code", "price": 78 },
+        { "label": "240 Diamond Code", "price": 158 },
+        { "label": "610 Diamond Code", "price": 400 },
+        { "label": "1240 Diamond Code", "price": 800 },
+        { "label": "2530 Diamond Code", "price": 1600 },
+        { "label": "Weekly Code", "price": 155 },
+        { "label": "Monthly Code", "price": 775 }
+      ]
+    },
+    {
+      "slug": "jineshop-pubg-uc",
+      "name": "PUBG Mobile UC (JineShop listing)",
+      "categorySlug": "game-topup",
+      "categoryKey": "game-topup",
+      "icon": "🎮",
+      "image": "/images/products/pubg-uc.webp",
+      "gradient": "from-amber-500 to-yellow-700",
+      "description": "PUBG Mobile UC top-up packages for Bangladesh customers.",
+      "deliveryTime": "Provider-dependent",
+      "discountPercent": 0,
+      "stock": 0,
+      "status": "inactive",
+      "verified": false,
+      "verificationNote": "Public channel says PUBG UC moved to KhelaStore; the old listing must be rechecked by the shop owner before activation.",
+      "sourceUrl": "https://jineshop.com/giftvoucher/129/Pubg-offer",
+      "inputLabel": "PUBG Player ID",
+      "inputPlaceholder": "Enter your PUBG Mobile Player ID",
+      "rules": [
+        "Enter the correct PUBG Mobile Player ID before ordering.",
+        "Confirm package availability and final price before accepting payment."
+      ],
+      "packages": [
+        { "label": "325 UC", "price": 500 },
+        { "label": "660 UC", "price": 1000 },
+        { "label": "1800 UC", "price": 2500 },
+        { "label": "3850 UC", "price": 5000 },
+        { "label": "8100 UC", "price": 9500 }
+      ]
+    },
+    {
+      "slug": "jineshop-freefire-weekly",
+      "name": "Free Fire Weekly Membership (price check required)",
+      "categorySlug": "game-topup",
+      "categoryKey": "game-topup",
+      "icon": "🎫",
+      "image": "/images/products/ff-weekly-lite.webp",
+      "gradient": "from-violet-600 to-purple-800",
+      "description": "Historical weekly membership listing. Inactive pending current price confirmation.",
+      "deliveryTime": "Not confirmed",
+      "discountPercent": 0,
+      "stock": 0,
+      "status": "inactive",
+      "verified": false,
+      "verificationNote": "Historical channel price only (৳148 offer / ৳158 regular). Current price and availability unconfirmed.",
+      "sourceUrl": "https://jineshop.com/",
+      "inputLabel": "Free Fire Player UID",
+      "inputPlaceholder": "Enter your Free Fire Player UID",
+      "rules": [
+        "This is a historical reference price only; verify the current price and availability before activation.",
+        "Only process orders after confirming the correct server and Player UID."
+      ],
+      "packages": [{ "label": "Weekly Membership", "price": 158 }]
+    }
+  ],
+  "offers": [
+    {
+      "title": "SISTER25 — historical +25 Diamond promotion",
+      "discount": "+25 Diamonds; historical code SISTER25; verify validity",
+      "type": "promo",
+      "status": "inactive",
+      "productSlug": null,
+      "verified": false,
+      "verificationNote": "Seen in channel history only; one-per-customer and daily caps mentioned, current validity unknown."
+    },
+    {
+      "title": "Free Fire Weekly — historical ৳148 offer",
+      "discount": "৳148 promotional price (regular price previously listed as ৳158); verify validity",
+      "type": "promo",
+      "status": "inactive",
+      "productSlug": "jineshop-freefire-weekly",
+      "verified": false,
+      "verificationNote": "Historical channel price only."
+    }
+  ]
+}

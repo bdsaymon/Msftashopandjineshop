@@ -1,0 +1,1 @@
+DELETE FROM public.app_config WHERE key = 'ai_fix_probe';

@@ -1,0 +1,2 @@
+update public.app_config set value = to_jsonb('https://msfta.shop/logo.png'::text), updated_at = now() where key = 'logo_url';
+update public.app_config set value = to_jsonb('https://msfta.shop/favicon.png'::text), updated_at = now() where key = 'favicon_url';

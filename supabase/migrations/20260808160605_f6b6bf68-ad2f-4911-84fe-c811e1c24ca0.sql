@@ -1,0 +1,1 @@
+update public.app_config set value = to_jsonb('#6D28D9'::text) where key = 'primary_color';
